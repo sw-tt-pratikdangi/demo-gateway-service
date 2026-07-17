@@ -1,0 +1,87 @@
+.memorial-gallery {
+  max-width: 700px;
+  margin: auto;
+}
+
+.memorial-slider {
+  margin-bottom: 18px;
+}
+
+.memorial-slider img{
+
+    width:100%;
+
+    height:640px;
+
+    object-fit:cover;
+
+}
+
+
+.memorial-thumbnails{
+
+    margin-top:15px;
+
+}
+
+.memorial-thumbnails img{
+
+    width:100%;
+
+    height:95px;
+
+    object-fit:cover;
+
+    cursor:pointer;
+
+}
+
+
+.memorial-thumbnails .slick-slide{
+
+    margin:0 8px;
+
+}
+
+.memorial-thumbnails .slick-current img{
+
+    border:3px solid #d89d4c;
+
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 20;
+  width: 42px;
+  height: 42px;
+}
+
+.slick-prev {
+  left: 20px;
+}
+
+.slick-next {
+  right: 20px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 40px;
+  color: #fff;
+}
+
+@media (max-width: 991px) {
+  .memorial-slider img {
+    height: 420px;
+  }
+}
+
+@media (max-width: 767px) {
+  .memorial-slider img {
+    height: 280px;
+  }
+
+  .memorial-thumbnails img {
+    height: 70px;
+  }
+}

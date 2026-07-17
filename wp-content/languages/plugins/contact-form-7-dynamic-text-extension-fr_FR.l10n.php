@@ -1,0 +1,2 @@
+<?php
+return ['x-generator'=>'GlotPress/4.0.3','translation-revision-date'=>'2021-09-07 06:24:40+0000','plural-forms'=>'nplurals=2; plural=n > 1;','project-id-version'=>'Plugins - Contact Form 7 &#8211; Dynamic Text Extension - Stable (latest release)','language'=>'fr','messages'=>['Contact Form 7 - Dynamic Text Extension'=>'Contact Form 7 - Dynamic Text Extension','Insert Tag'=>'Insérer Tag','Class attribute'=>'Class attribute','Id attribute'=>'Id attribute','Field type'=>'Type de champ','dynamic hidden'=>'dynamic hidden','dynamic text'=>'Texte dynamique']];

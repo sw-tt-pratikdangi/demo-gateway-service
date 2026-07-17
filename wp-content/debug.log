@@ -1,0 +1,46 @@
+[03-Jul-2026 10:24:08 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:25:42 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:26:34 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:27:11 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:27:40 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:28:04 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:28:48 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:32:34 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:32:34 UTC] PHP Fatal error:  Uncaught TypeError: basename(): Argument #1 ($path) must be of type string, array given in C:\xampp\htdocs\demo-gateway-service\wp-content\themes\astra-child\inc\custom-functions.php:1286
+Stack trace:
+#0 C:\xampp\htdocs\demo-gateway-service\wp-content\themes\astra-child\inc\custom-functions.php(1286): basename()
+#1 C:\xampp\htdocs\demo-gateway-service\wp-content\themes\astra-child\inc\custom-functions.php(1265): gateway_upload_cf7_image()
+#2 C:\xampp\htdocs\demo-gateway-service\wp-includes\class-wp-hook.php(343): gateway_create_memorial_post()
+#3 C:\xampp\htdocs\demo-gateway-service\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 C:\xampp\htdocs\demo-gateway-service\wp-includes\plugin.php(570): WP_Hook->do_action()
+#5 C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-7\includes\submission.php(713): do_action_ref_array()
+#6 C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-7\includes\submission.php(111): WPCF7_Submission->before_send_mail()
+#7 [internal function]: WPCF7_Submission->{closure}()
+#8 C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-7\includes\l10n.php(147): call_user_func()
+#9 C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-7\includes\submission.php(137): wpcf7_switch_locale()
+#10 C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-7\includes\submission.php(35): WPCF7_Submission->proceed()
+#11 C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-7\includes\contact-form.php(1075): WPCF7_Submission::get_instance()
+#12 C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-7\includes\rest-api.php(369): WPCF7_ContactForm->submit()
+#13 C:\xampp\htdocs\demo-gateway-service\wp-includes\rest-api\class-wp-rest-server.php(1287): WPCF7_REST_Controller->create_feedback()
+#14 C:\xampp\htdocs\demo-gateway-service\wp-includes\rest-api\class-wp-rest-server.php(1120): WP_REST_Server->respond_to_request()
+#15 C:\xampp\htdocs\demo-gateway-service\wp-includes\rest-api\class-wp-rest-server.php(435): WP_REST_Server->dispatch()
+#16 C:\xampp\htdocs\demo-gateway-service\wp-includes\rest-api.php(471): WP_REST_Server->serve_request()
+#17 C:\xampp\htdocs\demo-gateway-service\wp-includes\class-wp-hook.php(341): rest_api_loaded()
+#18 C:\xampp\htdocs\demo-gateway-service\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters()
+#19 C:\xampp\htdocs\demo-gateway-service\wp-includes\plugin.php(570): WP_Hook->do_action()
+#20 C:\xampp\htdocs\demo-gateway-service\wp-includes\class-wp.php(418): do_action_ref_array()
+#21 C:\xampp\htdocs\demo-gateway-service\wp-includes\class-wp.php(821): WP->parse_request()
+#22 C:\xampp\htdocs\demo-gateway-service\wp-includes\functions.php(1343): WP->main()
+#23 C:\xampp\htdocs\demo-gateway-service\wp-blog-header.php(16): wp()
+#24 C:\xampp\htdocs\demo-gateway-service\index.php(17): require('C:\\xampp\\htdocs...')
+#25 {main}
+  thrown in C:\xampp\htdocs\demo-gateway-service\wp-content\themes\astra-child\inc\custom-functions.php on line 1286
+[03-Jul-2026 10:33:39 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:33:56 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:34:40 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:34:40 UTC] PHP Warning:  unlink(C:\xampp\htdocs\demo-gateway-service/wp-content/uploads/wpcf7_uploads/1999477809/300post1.png): Permission denied in C:\xampp\htdocs\demo-gateway-service\wp-admin\includes\file.php on line 1021
+[03-Jul-2026 10:38:46 UTC] PHP Warning:  Undefined variable $name in C:\xampp\htdocs\demo-gateway-service\wp-content\plugins\contact-form-entries\contact-form-entries.php on line 740
+[03-Jul-2026 10:38:46 UTC] PHP Warning:  unlink(C:\xampp\htdocs\demo-gateway-service/wp-content/uploads/wpcf7_uploads/1929013296/eastwood.jpg): Permission denied in C:\xampp\htdocs\demo-gateway-service\wp-admin\includes\file.php on line 1021
+[03-Jul-2026 10:51:11 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\xampp\htdocs\demo-gateway-service\wp-content\themes\astra-child\inc\custom-functions.php on line 1310
+[03-Jul-2026 10:51:11 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>astra-child</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\xampp\htdocs\demo-gateway-service\wp-includes\functions.php on line 6170
+[03-Jul-2026 10:51:18 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\xampp\htdocs\demo-gateway-service\wp-content\themes\astra-child\inc\custom-functions.php on line 1310

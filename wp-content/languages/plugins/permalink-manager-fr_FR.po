@@ -1,0 +1,766 @@
+# Translation of Plugins - Permalink Manager Lite - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - Permalink Manager Lite - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-01-12 10:28:05+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Permalink Manager Lite - Stable (latest release)\n"
+
+#: includes/views/permalink-manager-settings.php:71
+msgid "Redirect settings"
+msgstr "Réglages des redirections"
+
+#: includes/views/permalink-manager-settings.php:118
+msgid "Redirect with query parameters"
+msgstr "Rediriger avec des paramètres de requête"
+
+#: includes/views/permalink-manager-settings.php:96
+msgid "Extra redirects (aliases)"
+msgstr "Redirections supplémenrtaires (alias)"
+
+#: includes/views/permalink-manager-settings.php:120
+msgid "If enabled, the query parameters will be copied to the target URL when the redirect is triggered."
+msgstr "Si activé, les paramètres de requêtes seront copiés vers l’URL cible quand la redirection est déclenchée."
+
+#: includes/views/permalink-manager-settings.php:66
+msgid "Please go to \"<em>Redirect settings -> Trailing slashes redirect</em>\" to force the trailing slashes mode with redirect."
+msgstr "Veuillez aller dans « <em>Réglages des redirections -> Redirection des barres obliques </em> » pour forcer le mode barre oblique avec une redirection."
+
+#: includes/views/permalink-manager-settings.php:120
+msgid "Example: <em>https://example.com/product/old-product-url/<strong>?discount-code=blackfriday</strong></em> => <em>https://example.com/new-product-url/<strong>?discount-code=blackfriday</strong></em>"
+msgstr "Exemple : <em>https://exemple.fr/produit/vieille-url-produit/<strong>?code-reduction=blackfriday</strong></em> => <em>https://exemple.fr/produit/nouvelle-url-produit/<strong>?discount-code=blackfriday</strong></em>"
+
+#: includes/views/permalink-manager-settings.php:108
+msgid "Please note that the new redirects will be saved only if \"Extra redirects (aliases)\" option is turned on above."
+msgstr "Veuillez noter que les nouvelles redirections ne seront enregistrées que si l’option « redirections supplémentaires (alias) » est activé ci-dessus."
+
+#: includes/views/permalink-manager-settings.php:238
+msgid "If enabled, Permalink Manager will use the \"primary category\" for the default post permalinks.<br />Works with: <strong>Yoast SEO, The SEO Framework, RankMath and SEOPress</strong>."
+msgstr "Si activé, Permalink Manager va utiliser la « catégorie principale » pour les permaliens par défaut des articles.<br/>Fonctionne avec : Yoast SEO, The SEO Framework, RankMath et SEOPress</strong>."
+
+#: includes/views/permalink-manager-settings.php:114
+msgid "Please go to \"<em>General settings -> Trailing slashes</em>\" to choose if trailing slashes should be added or removed from WordPress permalinks."
+msgstr "Veuillez aller à « <em>Réglages généraux -> Barres obliques de fin de ligne</em> » pour choisir si les barres obliques doivent être ajoutées ou supprimées aux permaliens de WordPress."
+
+#: includes/views/permalink-manager-settings.php:236
+msgid "\"Primary category\" support"
+msgstr "Prise en charge de la « catégorie principale »"
+
+#: includes/views/permalink-manager-settings.php:176
+msgid "Exclude drafts"
+msgstr "Exclure les brouillons"
+
+#: includes/views/permalink-manager-settings.php:249
+msgid "Show \"Native slug\" field in URI Editor"
+msgstr "Afficher le champ « slug natif » dans l’éditeur d’URI"
+
+#: includes/views/permalink-manager-settings.php:217
+msgid "Ultimate Member support"
+msgstr "Support d’Ultimate Member"
+
+#: includes/views/permalink-manager-settings.php:104
+msgid "Save old custom permalinks as extra redirects"
+msgstr "Enregistrer les anciens permaliens en tant que redirections supplémentaires"
+
+#: includes/views/permalink-manager-settings.php:220
+msgid "If enabled, Permalink Manager will detect the additional Ultimate Member pages (eg. \"account\" sections)."
+msgstr "Si activé, Permalink Manager détectera les pages additionnelles d’Ultimate Member (les sections « compte », par exemple.)"
+
+#: includes/views/permalink-manager-uri-editor-post.php:130
+msgid "The above permalink will be automatically updated and is locked for editing."
+msgstr "Le permalien ci-dessus sera automatiquement mis à jour et la modification sera vérouillée."
+
+#: includes/views/permalink-manager-settings.php:213
+msgid "If disabled, the custom permalinks <strong>will not be saved</strong> for the posts imported with WP All Import plugin."
+msgstr "Si désactivé, les permaliens personnalisés <strong>ne seront pas enregistrés</strong> pour les publications importées avec l’extension WP All Import."
+
+#: includes/views/permalink-manager-permastructures.php:181
+msgid "The current permastructures settings will be automatically applied <strong>only to the new posts & terms</strong>."
+msgstr "Les réglages de permastructures actuels seront automatiquement appliqués <strong> uniquement aux nouvelles publications et aux nouveaux termes</strong>."
+
+#. translators: %s: Regenerate/reset admin URL
+#: includes/views/permalink-manager-permastructures.php:184
+msgid "To apply the <strong>new format to existing posts and terms</strong>, please use \"<a href=\"%s\">Regenerate/reset</a>\" tool after you update the permastructure settings below."
+msgstr "Pour appliquer le <strong>nouveau format pour les publications et les termes existants</strong>, veuillez utiliser l’outil « <a href=\"%s\">Régénérer/réinitialiser</a> » après avoir mis à jour les réglages de la permastructure ci-dessous."
+
+#: includes/views/permalink-manager-settings.php:274
+msgid "Contributor (edit_posts)"
+msgstr "Contributeur (edit_posts)"
+
+#: includes/views/permalink-manager-settings.php:274
+msgid "Author (publish_posts)"
+msgstr "Auteur (publish_posts)"
+
+#: includes/views/permalink-manager-settings.php:274
+msgid "Editor (publish_pages)"
+msgstr "Éditeur(publish_pages)"
+
+#: includes/views/permalink-manager-settings.php:274
+msgid "Administrator (edit_theme_options)"
+msgstr "Administrateur (edit_theme_options)"
+
+#: includes/views/permalink-manager-settings.php:268
+msgid "No, keep accented letters in the slugs"
+msgstr "Non, conserver les lettres accentuées dans les slugs"
+
+#: includes/views/permalink-manager-settings.php:266
+msgid "Convert accented letters"
+msgstr "Convertir les lettres accentuées"
+
+#: includes/views/permalink-manager-settings.php:144
+msgid "Exclude content types"
+msgstr "Exclure les types de contenus"
+
+#: includes/views/permalink-manager-settings.php:273
+msgid "URI Editor role capability"
+msgstr "Capacité du rôle Éditeur d’URI"
+
+#: includes/views/permalink-manager-settings.php:269
+msgid "If enabled, all the accented letters will be replaced with their non-accented equivalent (eg. Å => A, Æ => AE, Ø => O, Ć => C)."
+msgstr "Si activé, les lettres accentuées seront remplacées par leur équivalent non accentué (ex : Å => A, Æ => AE, Ø => O, Ć => C.)"
+
+#: includes/views/permalink-manager-settings.php:259
+msgid "Strip special characters"
+msgstr "Supprimer les caractères spéciaux"
+
+#: includes/views/permalink-manager-settings.php:146
+msgid "Permalink Manager will ignore and not filter the custom permalinks of all selected above post types & taxonomies."
+msgstr "Permalink Manager ignorere et ne filtrera pas les permaliens personnalisés des types de publications et des taxonomies sélectionnées ci-dessus."
+
+#: includes/views/permalink-manager-settings.php:232
+msgid "If enabled, the HTML breadcrumbs will be filtered by Permalink Manager to mimic the current URL structure.<br />Works with: <strong>WooCommerce, Yoast SEO, Slim Seo, RankMath and SEOPress</strong> breadcrumbs."
+msgstr "Si activé, les fils d’Ariane HTML seront filtrés par Permalink Manager pour imiter la structure de l’URL en cours.<br />Fonctionne avec les fils d'Ariane de <strong>WooCommerce, Yoast SEO, Slim Seo, RankMath et SEOPress</strong>."
+
+#: includes/views/permalink-manager-settings.php:230
+msgid "Breadcrumbs support"
+msgstr "Supports des fils d’Ariane"
+
+#: includes/views/permalink-manager-settings.php:130
+msgid "Redirect mode"
+msgstr "Mode de redirection"
+
+#: includes/views/permalink-manager-settings.php:132
+msgid "Disable (Permalink Manager redirect functions)"
+msgstr "Désactiver (les fonction de redirection de Permalink Manager)"
+
+#: includes/views/permalink-manager-settings.php:132
+msgid "301 redirect"
+msgstr "Redirection 301"
+
+#: includes/views/permalink-manager-settings.php:132
+msgid "302 redirect"
+msgstr "Redirection 302"
+
+#: includes/views/permalink-manager-settings.php:133
+msgid "Permalink Manager includes a set of hooks that allow to extend the redirect functions used natively by WordPress to avoid 404 errors."
+msgstr "Permalink Manager inclus un jeu de crochets qui permet d’étendre les fonctions de redirections utilisées nativement par WordPress et éviter les erreurs 404."
+
+#: includes/views/permalink-manager-settings.php:133
+msgid "You can disable this feature if you do not want Permalink Manager to trigger any additional redirect functions at all."
+msgstr "Vous pouvez désactiver cette fonctionnalité si vous ne voulez pas du tout que Permalink Manager ne déclenche de redirections additionnelles."
+
+#: includes/views/permalink-manager-settings.php:108
+msgid "If enabled, Permalink Manager will save the \"extra redirect\" for earlier version of custom permalink after you change it (eg. with URI Editor or Regenerate/reset tool)."
+msgstr "Si activé, Permalink Manager enregistrera les « redirections additionnelles » pour les versions antérieures du permalien, après l’avoir changé (avec l’éditeur d’URI par exemple ou l’outil de régénération/réinitialisation)."
+
+#: includes/views/permalink-manager-settings.php:124
+msgid "Force HTTPS/WWW"
+msgstr "Forcer HTTPS/WWW"
+
+#: includes/views/permalink-manager-settings.php:112
+msgid "Trailing slashes redirect"
+msgstr "Redirection des barres obliques"
+
+#: includes/views/permalink-manager-settings.php:182
+msgid "Third party plugins"
+msgstr "Extensions tierces"
+
+#: includes/views/permalink-manager-settings.php:56
+msgid "Slugs mode"
+msgstr "Type de slugs"
+
+#: includes/views/permalink-manager-settings.php:58
+msgid "Inherit parents' slugs"
+msgstr "Hériter des slugs parents"
+
+#: includes/views/permalink-manager-settings.php:90
+msgid "Old slug redirect"
+msgstr "Redirection des anciens slugs"
+
+#: includes/core/permalink-manager-actions.php:528
+#: includes/views/permalink-manager-tools.php:176
+msgid "Custom permalinks"
+msgstr "Permaliens personnalisés"
+
+#: includes/core/permalink-manager-actions.php:532
+msgid "Custom redirects"
+msgstr "Redirections personnalisés"
+
+#: includes/core/permalink-manager-actions.php:536
+msgid "External redirects"
+msgstr "Redirections externes"
+
+#: includes/core/permalink-manager-actions.php:107
+#: includes/core/permalink-manager-actions.php:522
+msgid "You are not allowed to remove Permalink Manager data!"
+msgstr "Vous n’êtes pas autorisé à retirer les données de Permalink Manager !"
+
+#. Translators: %s is the name of the data field that was removed
+#: includes/core/permalink-manager-actions.php:558
+msgid "%s were removed!"
+msgstr "%s ont été retirés !"
+
+#: includes/views/permalink-manager-debug.php:71
+msgid "Remove all custom permalinks"
+msgstr "Retirer tous les permaliens personnalisés"
+
+#: includes/views/permalink-manager-debug.php:78
+msgid "Remove all custom redirects"
+msgstr "Retirer toutes les redirections personnalisées"
+
+#: includes/views/permalink-manager-debug.php:85
+msgid "List of external redirects set-up by this plugin."
+msgstr "Liste des redirections externes définies par cette extension."
+
+#: includes/views/permalink-manager-debug.php:85
+msgid "Remove all external redirects"
+msgstr "Retirer les redirections externes"
+
+#: includes/views/permalink-manager-debug.php:86
+msgid "Array with external redirects"
+msgstr "Tableau avec les redirections externes"
+
+#: includes/views/permalink-manager-debug.php:92
+msgid "List of permastructures set-up by this plugin."
+msgstr "Liste des permastructures définies par cette extension."
+
+#: includes/views/permalink-manager-debug.php:92
+msgid "Remove all permastructures settings"
+msgstr "Retirer les réglages des permastructures"
+
+#: includes/views/permalink-manager-debug.php:99
+msgid "List of plugin settings."
+msgstr "Liste des réglages de l’extension."
+
+#: includes/views/permalink-manager-debug.php:99
+msgid "Remove all plugin settings"
+msgstr "Retirer tous les réglages de l’extension"
+
+#: includes/core/permalink-manager-admin-functions.php:195
+msgid "Documentation"
+msgstr "Documentation"
+
+#: includes/core/permalink-manager-admin-functions.php:148
+msgid "Are you sure? This action cannot be undone!"
+msgstr "Êtes-vous sûr·e ? Cette action ne peut pas être annulée !"
+
+#: includes/views/permalink-manager-settings.php:126
+msgid "Please disable it if you encounter any redirect loop issues."
+msgstr "Veuillez désactiver si vous rencontrer un problème de boucle de redirections."
+
+#: includes/views/permalink-manager-settings.php:92
+msgid "If enabled, the visitors trying to access the URL with the old slug will be redirected to the canonical permalink."
+msgstr "Si activé, les visiteurs qui essayent d’accéder à cette URL avec l’ancien slug seront redirigés vers le permalien canonique."
+
+#: includes/views/permalink-manager-settings.php:114
+msgid "Permalink Manager can force the trailing slashes settings in the custom permalinks with redirect."
+msgstr "Permalink Manager peut forcer les réglages des barres obliques dans les permaliens personnalisés avec redirection."
+
+#. translators: %s: WordPress.org docs reference
+#: includes/views/permalink-manager-settings.php:275
+msgid "Only the users who have selected capability will be able to access URI Editor.<br />The list of capabilities <a href=\"%s\" target=\"_blank\">can be found here</a>."
+msgstr "Seuls les internautes qui ont sélectionné la permission pourront accéder à l’éditeur d’URI.<br />La liste des permissions <a href=\"%s\" target=\"_blank\">peut être trouvée ici</a>."
+
+#: includes/views/permalink-manager-settings.php:100
+msgid "You can disable this feature if you use another plugin to control the redirects, eg. Yoast SEO Premium or Redirection."
+msgstr "Vous pouvez désactiver cette fonctionnalité si vous utilisez une autre extension pour contrôler les redirections, par exemple Yoast SEO Premium ou Redirection."
+
+#: includes/views/permalink-manager-ui-elements.php:399
+msgid "Upgrade to PRO"
+msgstr "Passer à la version Pro"
+
+#: includes/views/permalink-manager-settings.php:261
+#: includes/views/permalink-manager-settings.php:268
+msgid "Yes, use native settings"
+msgstr "Oui, utilisez les réglages natifs"
+
+#: includes/views/permalink-manager-settings.php:262
+msgid "If enabled only alphanumeric characters, underscores and dashes will be allowed for post/term slugs."
+msgstr "Si activé, seuls les caractères alphanumériques, les tirets bas et les tirets seront autorisés pour les slugs de publication/ de terme."
+
+#: includes/views/permalink-manager-settings.php:261
+msgid "No, keep special characters (.,|_+) in the slugs"
+msgstr "Non, conservez les caractères spéciaux (.,|_+) dans les slugs"
+
+#: includes/views/permalink-manager-ui-elements.php:709
+msgid "Save permalink"
+msgstr "Enregistrer le permalien"
+
+#: includes/views/permalink-manager-ui-elements.php:735
+msgid "Manage redirects"
+msgstr "Gérer les redirections"
+
+#. translators: %s: Permastructures admin URL
+#: includes/integrations/permalink-manager-third-parties.php:405
+msgid "If empty, a default permalink based on your current <a href=\"%s\" target=\"_blank\">permastructure settings</a> will be used."
+msgstr "Si vide, un permalien par défaut basé sur vos <a href=\"%s\" target=\"_blank\">réglages de structure</a> actuels sera utilisé."
+
+#: includes/views/permalink-manager-tools.php:255
+msgid "Regenerate custom permalinks"
+msgstr "Régénérer les permaliens personnalisés"
+
+#: includes/views/permalink-manager-tools.php:257
+msgid "Use original URLs as custom permalinks"
+msgstr "Utilisez les URL originales comme permaliens personnalisés"
+
+#: includes/views/permalink-manager-uri-editor-post.php:216
+msgid "Search"
+msgstr "Rechercher"
+
+#: includes/core/permalink-manager-actions.php:540
+#: includes/core/permalink-manager-actions.php:544
+#: includes/views/permalink-manager-permastructures.php:163
+msgid "Permastructure settings"
+msgstr "Réglages de permastructure"
+
+#: includes/views/permalink-manager-permastructures.php:146
+msgid "Permastructure translations"
+msgstr "Traductions de permastructure"
+
+#: includes/views/permalink-manager-ui-elements.php:682
+msgid "Native slug"
+msgstr "Slug natif"
+
+#: includes/views/permalink-manager-uri-editor-post.php:109
+msgid "Inherit (Attachment)"
+msgstr "Hérité (fichier joint)"
+
+#: includes/views/permalink-manager-tools.php:256
+msgid "Regenerate native slugs"
+msgstr "Régénérer les slugs d’URL natifs"
+
+#: includes/views/permalink-manager-permastructures.php:163
+msgid "Do not automatically append the slug"
+msgstr "Ne pas apposer automatiquement le slug"
+
+#: includes/views/permalink-manager-permastructures.php:146
+msgid "If you would like to translate the permastructures and set-up different permalink structure per language, please fill in the fields below. Otherwise the permastructure set for default language (see field above) will be applied."
+msgstr "Si vous souhaitez traduire les permastructures et définir différentes structures de permaliens par langue, veuillez remplir les champs ci-dessous. Sinon, la permastructure définie pour la langue par défaut (voir le champ ci-dessus) sera appliquée."
+
+#: includes/views/permalink-manager-tools.php:85
+msgid "Fix custom permalinks & redirects"
+msgstr "Corriger les permaliens et les redirections personnalisées"
+
+#: includes/views/permalink-manager-ui-elements.php:682
+msgid "The native slug is by default automatically used in native permalinks (when Permalink Manager is disabled)."
+msgstr "Le slug natif est par défaut automatiquement utilisé dans les permaliens natifs (lorsque Permalink Manager est désactivé)."
+
+#: includes/views/permalink-manager-settings.php:284
+msgid "Automatically fix broken URIs"
+msgstr "Corriger automatiquement les URI cassés"
+
+#: includes/core/permalink-manager-actions.php:397
+msgid "The redirect was removed successfully!"
+msgstr "La redirection a bien été supprimée !"
+
+#: includes/views/permalink-manager-tools.php:104
+msgid "Remove Redirect"
+msgstr "Retirer la redirection"
+
+#: includes/views/permalink-manager-ui-elements.php:663
+msgid "The custom URI cannot be edited on frontpage."
+msgstr "L’URI personnalisé ne peut pas être modifié sur la page d’accueil."
+
+#: includes/views/permalink-manager-uri-editor-post.php:189
+msgid "All dates"
+msgstr "Toutes les dates"
+
+#: includes/views/permalink-manager-uri-editor-post.php:211
+msgid "Filter"
+msgstr "Filtrer"
+
+#: includes/views/permalink-manager-uri-editor.php:93
+msgid "Apply"
+msgstr "Appliquer"
+
+#. Plugin Name of the plugin
+#: permalink-manager.php
+msgid "Permalink Manager Lite"
+msgstr "Permalink Manager Lite"
+
+#. Plugin URI of the plugin
+#: permalink-manager.php
+msgid "https://permalinkmanager.pro?utm_source=plugin"
+msgstr "https://permalinkmanager.pro?utm_source=plugin"
+
+#: includes/views/permalink-manager-uri-editor-post.php:147
+msgid "Slug"
+msgstr "Slug"
+
+#: includes/views/permalink-manager-settings.php:43
+msgid "General settings"
+msgstr "Réglages généraux"
+
+#: includes/views/permalink-manager-settings.php:63
+msgid "Trailing slashes"
+msgstr "Barres obliques"
+
+#: includes/views/permalink-manager-settings.php:65
+msgid "Use default settings"
+msgstr "Utiliser les réglages par défaut"
+
+#: includes/views/permalink-manager-settings.php:65
+msgid "Add trailing slashes"
+msgstr "Ajouter une barre oblique à la fin"
+
+#: includes/views/permalink-manager-settings.php:66
+msgid "This option can be used to alter the native settings and control if trailing slash should be added or removed from the end of posts & terms permalinks."
+msgstr "Cette option peut être utilisée pour modifier les réglages natifs et contrôler si la barre oblique de fin doit être ajoutée ou supprimée à la fin des permaliens de publications et de termes."
+
+#: includes/views/permalink-manager-settings.php:243
+msgid "Advanced settings"
+msgstr "Réglages avancés"
+
+#: includes/views/permalink-manager-tools.php:34
+msgid "Permalink Duplicates"
+msgstr "Doublons de permalien"
+
+#: includes/views/permalink-manager-tools.php:50
+msgid "Custom Permalinks"
+msgstr "Permaliens personnalisés"
+
+#: includes/views/permalink-manager-tools.php:84
+msgid "List of duplicated permalinks"
+msgstr "Liste des permaliens dupliqués"
+
+#: includes/views/permalink-manager-tools.php:100
+msgid "Extra Redirect"
+msgstr "Redirection supplémentaire"
+
+#: includes/views/permalink-manager-tools.php:111
+msgid "Edit term"
+msgstr "Modifier le terme"
+
+#: includes/views/permalink-manager-tools.php:114
+msgid "(Removed term)"
+msgstr "(terme retiré)"
+
+#: includes/views/permalink-manager-tools.php:123
+msgid "Edit post"
+msgstr "Modifier la publication"
+
+#: includes/views/permalink-manager-tools.php:126
+msgid "(Removed post)"
+msgstr "(publication retirée)"
+
+#: includes/views/permalink-manager-tools.php:141
+msgid "Congratulations! No duplicated URIs or Redirects found!"
+msgstr "Félicitations ! Aucune URL ou redirection en double trouvée !"
+
+#: includes/views/permalink-manager-tools.php:172
+#: includes/views/permalink-manager-tools.php:251
+msgid "Mode"
+msgstr "Mode"
+
+#: includes/views/permalink-manager-tools.php:181
+#: includes/views/permalink-manager-tools.php:261
+msgid "Select content type"
+msgstr "Sélectionner le type de contenu"
+
+#: includes/views/permalink-manager-tools.php:202
+#: includes/views/permalink-manager-tools.php:282
+msgid "Select taxonomies"
+msgstr "Sélectionner les taxonomies"
+
+#: includes/views/permalink-manager-tools.php:213
+#: includes/views/permalink-manager-tools.php:293
+msgid "Select post statuses"
+msgstr "Sélectionner les états de publication"
+
+#: includes/views/permalink-manager-tools.php:222
+#: includes/views/permalink-manager-tools.php:302
+msgid "Select IDs"
+msgstr "Sélectionner les ID"
+
+#: includes/views/permalink-manager-tools.php:193
+#: includes/views/permalink-manager-tools.php:273
+msgid "Select post types"
+msgstr "Sélectionner les types d’articles"
+
+#: includes/views/permalink-manager-tools.php:46
+msgid "Stop Words"
+msgstr "Mots vides"
+
+#: includes/views/permalink-manager-tools.php:177
+msgid "Native slugs"
+msgstr "Slugs natifs"
+
+#: includes/views/permalink-manager-settings.php:65
+msgid "Remove trailing slashes"
+msgstr "Retirer les barres obliques finales"
+
+#: includes/views/permalink-manager-tools.php:38
+msgid "Find & Replace"
+msgstr "Trouver et remplacer"
+
+#: includes/views/permalink-manager-tools.php:115
+#: includes/views/permalink-manager-tools.php:127
+msgid "Remove broken URI"
+msgstr "Retirer l’URI cassé"
+
+#: includes/integrations/permalink-manager-woocommerce.php:317
+msgid "Custom URI"
+msgstr "URI personnalisé"
+
+#: includes/core/permalink-manager-actions.php:453
+msgid "The settings are saved!"
+msgstr "Les réglages sont enregistrés !"
+
+#. translators: %s is the custom URI that was removed.
+#: includes/core/permalink-manager-actions.php:361
+msgid "URI \"%s\" was removed successfully!"
+msgstr "L’URL « %s » a bien été supprimée !"
+
+#: includes/core/permalink-manager-admin-functions.php:199
+msgid "Buy Permalink Manager Pro"
+msgstr "Acheter Permalink Manager PRO"
+
+#: includes/views/permalink-manager-permastructures.php:161
+msgid "Restore default permastructure"
+msgstr "Restaurer la permastructure par défaut"
+
+#. translators: The global value of the "Auto-update" mode setting
+#: includes/views/permalink-manager-ui-elements.php:631
+msgid "Use global settings [%s]"
+msgstr "Utiliser les réglages globaux [%s]"
+
+#: includes/views/permalink-manager-ui-elements.php:651
+msgid "Close: "
+msgstr "Fermer : "
+
+#: includes/integrations/permalink-manager-language-plugins.php:718
+msgid "Language"
+msgstr "Langue"
+
+#: includes/views/permalink-manager-debug.php:23
+msgid "Debug"
+msgstr "Débogage"
+
+#: includes/views/permalink-manager-permastructures.php:56
+#: includes/views/permalink-manager-permastructures.php:215
+#: includes/views/permalink-manager-tools.php:189
+#: includes/views/permalink-manager-tools.php:269
+#: includes/views/permalink-manager-ui-elements.php:100
+msgid "Taxonomies"
+msgstr "Taxonomies"
+
+#: includes/views/permalink-manager-permastructures.php:66
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: includes/views/permalink-manager-debug.php:79
+msgid "Array with redirects"
+msgstr "Tableau avec les redirections"
+
+#: includes/views/permalink-manager-debug.php:78
+msgid "List of custom redirects set-up by this plugin."
+msgstr "Liste des redirections personnalisées définies par cette extension."
+
+#. translators: Permalink Manager Pro website
+#: includes/views/permalink-manager-ui-elements.php:838
+msgid "This functionality is available only in <a href=\"%s\" target=\"_blank\">Permalink Manager Pro</a>."
+msgstr "Fonctionnalité disponible uniquement dans <a href=\"%s\" target=\"_blank\">Permalink Manager PRO</a>."
+
+#: includes/integrations/permalink-manager-third-parties.php:328
+msgid "\"Custom Permalinks\" URIs were imported!"
+msgstr "Les URI « Permaliens personnalisés » ont été importées !"
+
+#: includes/core/permalink-manager-actions.php:371
+msgid "URI and/or custom redirects does not exist or were already removed!"
+msgstr "L’URI et/ou les redirections personnalisées n’existent pas ou ont déjà été supprimés !"
+
+#: includes/core/permalink-manager-admin-functions.php:177
+#: includes/views/permalink-manager-uri-editor.php:25
+msgid "URI Editor"
+msgstr "Éditeur d’URI"
+
+#: includes/views/permalink-manager-permastructures.php:161
+msgid "Default permastructure"
+msgstr "Permastructure par défaut"
+
+#: includes/integrations/permalink-manager-third-parties.php:331
+msgid "No \"Custom Permalinks\" URIs were imported!"
+msgstr "Aucun URI « Permaliens personnalisés » n’a été importé !"
+
+#: includes/core/permalink-manager-actions.php:170
+msgid "No Custom URIs or Custom Redirects were removed!"
+msgstr "Aucun URI personnalisé ou redirection personnalisée n’a été supprimé !"
+
+#: includes/views/permalink-manager-uri-editor-post.php:153
+msgid "Edit"
+msgstr "Modifier"
+
+#: includes/views/permalink-manager-uri-editor-post.php:154
+msgid "View"
+msgstr "Voir"
+
+#. Author of the plugin
+#: permalink-manager.php
+msgid "Maciej Bis"
+msgstr "Maciej Bis"
+
+#. Author URI of the plugin
+#: permalink-manager.php
+msgid "http://maciejbis.net/"
+msgstr "http://maciejbis.net/"
+
+#: includes/views/permalink-manager-ui-elements.php:473
+#: includes/views/permalink-manager-ui-elements.php:502
+msgid "Title"
+msgstr "Titre"
+
+#: includes/views/permalink-manager-ui-elements.php:483
+msgid "Show more details"
+msgstr "Afficher plus de détails"
+
+#: includes/core/permalink-manager-admin-functions.php:178
+#: includes/views/permalink-manager-settings.php:23
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/views/permalink-manager-ui-elements.php:123
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+#: includes/views/permalink-manager-ui-elements.php:124
+msgid "Unselect all"
+msgstr "Tout désélectionner"
+
+#: includes/views/permalink-manager-ui-elements.php:516
+msgid "List of updated items"
+msgstr "Liste des éléments mis à jour"
+
+#: includes/views/permalink-manager-debug.php:67
+msgid "Debug data"
+msgstr "Données de débogage"
+
+#: includes/views/permalink-manager-permastructures.php:25
+msgid "Permastructures"
+msgstr "Permastructures"
+
+#: includes/views/permalink-manager-permastructures.php:187
+msgid "Save permastructures"
+msgstr "Enregistrer les permastructures"
+
+#: includes/views/permalink-manager-settings.php:77
+msgid "Canonical redirect"
+msgstr "Redirection canonique"
+
+#: includes/views/permalink-manager-settings.php:190
+msgid "Disable"
+msgstr "Désactiver"
+
+#: includes/views/permalink-manager-tools.php:31
+msgid "Tools"
+msgstr "Outils"
+
+#: includes/views/permalink-manager-tools.php:42
+msgid "Regenerate/Reset"
+msgstr "Régénérer/Réinitialiser"
+
+#: includes/views/permalink-manager-tools.php:166
+msgid "Replace with ..."
+msgstr "Remplacer par…"
+
+#: includes/views/permalink-manager-tools.php:315
+msgid "Regenerate"
+msgstr "Régénérer"
+
+#: includes/views/permalink-manager-uri-editor.php:99
+msgid "Per page"
+msgstr "Par page"
+
+#: includes/views/permalink-manager-uri-editor.php:104
+msgid "Post statuses"
+msgstr "États des publications"
+
+#: includes/views/permalink-manager-settings.php:296
+msgid "Save settings"
+msgstr "Enregistrer les réglages"
+
+#: includes/views/permalink-manager-tools.php:160
+msgid "Find ..."
+msgstr "Trouver…"
+
+#: includes/views/permalink-manager-tools.php:232
+#: includes/views/permalink-manager-tools.php:312
+msgid "Important notices"
+msgstr "Notification importantes"
+
+#: includes/views/permalink-manager-tools.php:235
+msgid "Find and replace"
+msgstr "Trouver et remplacer"
+
+#: includes/views/permalink-manager-uri-editor-post.php:66
+msgid "Post title"
+msgstr "Titre de la publication"
+
+#: includes/views/permalink-manager-uri-editor-post.php:148
+msgid "Post status"
+msgstr "État de la publication"
+
+#: includes/views/permalink-manager-ui-elements.php:475
+#: includes/views/permalink-manager-ui-elements.php:505
+msgid "Old Slug"
+msgstr "Ancien slug"
+
+#: includes/views/permalink-manager-ui-elements.php:476
+#: includes/views/permalink-manager-ui-elements.php:506
+msgid "New Slug"
+msgstr "Nouveau slug"
+
+#: includes/views/permalink-manager-debug.php:71
+msgid "List of the URIs generated by this plugin."
+msgstr "Liste des URI générés par cette extension."
+
+#: includes/views/permalink-manager-debug.php:93
+msgid "Array with permastructures"
+msgstr "Tableau avec les permastructures"
+
+#: includes/views/permalink-manager-debug.php:100
+msgid "Array with settings used in this plugin."
+msgstr "Tableau avec les réglages utilisés par cette extension."
+
+#: includes/views/permalink-manager-permastructures.php:51
+#: includes/views/permalink-manager-tools.php:188
+#: includes/views/permalink-manager-tools.php:268
+#: includes/views/permalink-manager-ui-elements.php:100
+msgid "Post types"
+msgstr "Types de publication"
+
+#: includes/views/permalink-manager-ui-elements.php:478
+#: includes/views/permalink-manager-ui-elements.php:508
+msgid "Old URI"
+msgstr "Ancien URI"
+
+#: includes/views/permalink-manager-ui-elements.php:479
+#: includes/views/permalink-manager-ui-elements.php:509
+msgid "New URI"
+msgstr "Nouvel URI"
+
+#: includes/core/permalink-manager-admin-functions.php:117
+#: includes/core/permalink-manager-gutenberg.php:44
+#: includes/integrations/permalink-manager-third-parties.php:399
+#: includes/integrations/permalink-manager-third-parties.php:442
+#: includes/integrations/permalink-manager-third-parties.php:687
+#: includes/views/permalink-manager-ui-elements.php:646
+#: includes/views/permalink-manager-ui-elements.php:651
+#: includes/views/permalink-manager-ui-elements.php:652
+#: includes/views/permalink-manager-ui-elements.php:777
+msgid "Permalink Manager"
+msgstr "Permalink Manager"

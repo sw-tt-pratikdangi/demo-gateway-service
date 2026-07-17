@@ -1,0 +1,150 @@
+/*************************************************************
+memorial single page css
+*****/
+.memorial-single {
+  padding: 70px 70px 70px 70px;
+  margin-top: 90px;
+}
+
+/* .memorial-container{
+    max-width:1150px;
+    margin:auto;
+} */
+
+.memorial-card {
+  background: #fff;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 60px;
+
+  padding: 60px;
+
+  box-shadow: 0 12px 45px rgba(0, 0, 0, 0.08);
+
+  border-radius: 6px;
+
+  overflow: hidden;
+}
+
+.memorial-left {
+  width: 46%;
+
+  flex-shrink: 0;
+}
+
+.memorial-right {
+  width: 54%;
+}
+
+.memorial-right h1 {
+  font-size: 52px;
+
+  line-height: 1.1;
+
+  margin: 0 0 12px;
+
+  font-weight: 700;
+}
+
+.years {
+  font-size: 34px;
+
+  margin-bottom: 35px;
+
+  color: #333;
+
+  font-weight: 500;
+}
+
+.description {
+  font-size: 22px;
+
+  line-height: 1.8;
+
+  color: #444;
+}
+
+.description p {
+  margin-bottom: 18px;
+  font-size: 16px;
+}
+
+.memorial-back {
+  margin-top: 30px;
+  color: #1b3a5c;
+}
+
+/* .back-btn{
+
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+
+    padding:12px 24px;
+
+    background:#ffffff;
+
+    color:#333;
+
+    border:1px solid #dcdcdc;
+
+    border-radius:8px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:all .3s ease;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+
+}
+
+.back-btn:hover{
+
+    background:#2d6cdf;
+
+    color:#fff;
+
+    border-color:#2d6cdf;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(45,108,223,.25);
+
+} */
+@media (max-width: 991px) {
+  .memorial-card {
+    flex-direction: column;
+
+    padding: 30px;
+
+    gap: 35px;
+  }
+
+  .memorial-left,
+  .memorial-right {
+    width: 100%;
+  }
+
+  .memorial-slider img {
+    height: 420px;
+  }
+
+  .memorial-right h1 {
+    font-size: 38px;
+  }
+
+  .years {
+    font-size: 26px;
+  }
+
+  .description {
+    font-size: 18px;
+  }
+}

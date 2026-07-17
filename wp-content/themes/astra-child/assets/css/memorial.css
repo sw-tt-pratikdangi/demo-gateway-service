@@ -1,0 +1,204 @@
+/*****
+Memorial
+*****/
+/*=============================
+    Memorial Grid
+=============================*/
+
+.gateway-memorial-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+}
+
+/*=============================
+    Card
+=============================*/
+
+.memorial-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+  transition: 0.35s;
+}
+
+.memorial-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+.memorial-card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  text-decoration: none !important;
+}
+
+/*=============================
+    Image
+=============================*/
+
+.memorial-image-wrapper {
+  overflow: hidden;
+  aspect-ratio: 1/1;
+  background: #f5f5f5;
+}
+
+.memorial-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.memorial-card:hover .memorial-image {
+  transform: scale(1.08);
+}
+
+/*=============================
+    Content
+=============================*/
+
+.memorial-content {
+  padding: 22px;
+}
+
+.memorial-content h3 {
+  margin: 0;
+  font-size: 24px;
+  color: #303030;
+  font-weight: 700;
+}
+
+.memorial-content .years {
+  display: block;
+  margin-top: 8px;
+  color: #888;
+  font-size: 16px;
+}
+
+.memorial-text {
+  margin-top: 15px;
+  color: #777;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/*=============================
+    Hover
+=============================*/
+
+.memorial-card:hover h3 {
+  color: #2b7ea7;
+}
+
+/*=============================
+    Responsive
+=============================*/
+
+@media (max-width: 1200px) {
+  .gateway-memorial-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .gateway-memorial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .gateway-memorial-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*=============================
+    Memorial search bar
+    */
+.memorial-search-form {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 50px;
+  width: 50%;
+}
+
+.memorial-search-form input {
+  flex: 1;
+  height: 56px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 8px;
+
+  padding: 0 20px;
+
+  font-size: 16px;
+}
+
+.memorial-search-form button {
+  width: 180px;
+  background: #2b7ea7;
+  color: #fff;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.memorial-search-form button:hover {
+  background: #236786;
+}
+
+/*=============================
+    Memorial pagination
+    */
+.memorial-pagination {
+  margin-top: 60px;
+
+  display: flex;
+
+  justify-content: center;
+}
+
+.memorial-pagination .page-numbers {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  margin: 0 5px;
+
+  border: 1px solid #ddd;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.memorial-pagination .current {
+  background: #2b7ea7;
+  color: #fff;
+}
+
+.memorial-pagination .page-numbers:hover {
+  background: #2b7ea7;
+  color: #fff;
+}
